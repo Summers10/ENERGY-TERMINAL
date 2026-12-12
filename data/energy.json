@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:45:18+00:00",
+ "generated_at": "2026-12-12T11:51:03+00:00",
  "source": "U.S. Energy Information Administration",
  "series": [
   {
@@ -1936,7 +1936,7 @@
    "vs_avg5_pct": -0.7789421530867953,
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-12T10:45:18+00:00"
+   "checked_at": "2026-12-12T11:51:03+00:00"
   },
   {
    "history": [
@@ -3872,7 +3872,7 @@
    "vs_avg5_pct": -5.005895677537461,
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-12T10:45:18+00:00"
+   "checked_at": "2026-12-12T11:51:03+00:00"
   },
   {
    "history": [
@@ -5808,7 +5808,7 @@
    "vs_avg5_pct": 1.2400873285605674,
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-12T10:45:18+00:00"
+   "checked_at": "2026-12-12T11:51:03+00:00"
   },
   {
    "history": [
@@ -7744,7 +7744,7 @@
    "vs_avg5_pct": -5.384621842390256,
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-12T10:45:18+00:00"
+   "checked_at": "2026-12-12T11:51:03+00:00"
   },
   {
    "history": [
@@ -9680,7 +9680,7 @@
    "vs_avg5_pct": 4.882210479964775,
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-12T10:45:18+00:00"
+   "checked_at": "2026-12-12T11:51:03+00:00"
   }
  ]
 }
