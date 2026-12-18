@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:29:26+00:00",
+ "generated_at": "2026-12-18T23:54:30+00:00",
  "source": "U.S. Energy Information Administration",
  "series": [
   {
@@ -1934,8 +1934,8 @@
    "avg5": 427.7242,
    "vs_avg5": -5.243200000000002,
    "vs_avg5_pct": -1.2258366489434083,
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "fetch failed: HTTP Error 403: Forbidden",
    "checked_at": "2026-12-18T01:29:26+00:00"
   },
   {
@@ -3870,8 +3870,8 @@
    "avg5": 26.244399999999995,
    "vs_avg5": -2.0103999999999935,
    "vs_avg5_pct": -7.660300864184336,
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "fetch failed: HTTP Error 403: Forbidden",
    "checked_at": "2026-12-18T01:29:26+00:00"
   },
   {
@@ -5806,8 +5806,8 @@
    "avg5": 222.769,
    "vs_avg5": 3.5749999999999886,
    "vs_avg5_pct": 1.6048013861892763,
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "fetch failed: HTTP Error 403: Forbidden",
    "checked_at": "2026-12-18T01:29:26+00:00"
   },
   {
@@ -7742,8 +7742,8 @@
    "avg5": 118.8246,
    "vs_avg5": -5.4846,
    "vs_avg5_pct": -4.615710888149424,
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "fetch failed: HTTP Error 403: Forbidden",
    "checked_at": "2026-12-18T01:29:26+00:00"
   },
   {
@@ -9678,8 +9678,8 @@
    "avg5": 3536.8,
    "vs_avg5": 219.19999999999982,
    "vs_avg5_pct": 6.197692829676538,
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "fetch failed: HTTP Error 403: Forbidden",
    "checked_at": "2026-12-18T01:29:26+00:00"
   }
  ]
